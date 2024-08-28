@@ -1,2 +1,3 @@
 Diagrama dos Casos de Uso
-![Casos de Uso drawio](https://github.com/user-attachments/assets/b1b7d213-1230-4dea-b47b-e349af4154e9)
+
+![Casos de Uso drawio (1)](https://github.com/user-attachments/assets/d0ddc3c5-1d69-4cd7-87a6-c62dbcdb9b30)
