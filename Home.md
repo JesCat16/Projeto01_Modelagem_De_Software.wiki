@@ -2,6 +2,6 @@ Essa aqui é a Wiki do trabalho de laboratório de Modelagem de Software Orienta
 
 
 
-Grupo:<br>
+**Grupo:**<br>
 ANA CAROLINA COGO NAMI<br>
 JÉSSICA MARTINS DE JESUS
