@@ -30,3 +30,14 @@
 | **Fluxo principal** | 1. Usuário entra na área de modificação cadastral.<br> 2. Sistema mostra as opções de modificações.<br> 3. Usuário clica na opção desejada.<br> 4. Sistema mostra o formulário para a alteração.<br> 5. Usuário completa as informações.<br> 6. Sistema atualiza o cadastro.|
 | **Fluxo alternativo** | |
 | **Fluxo de exceção** | 6e1.1. Sistema não consegue atualizar.<br> 6e1.2. Sistema mostra que não consegue atualizar e para tentar novamente mais tarde.<br> 6e1.3. Sistema volta para o fluxo principal 4.<br><br> 6e2.1. Sistema notifica que o(s) campo(s) não estão completos.<br> 6e2.2. Sistema volta para o fluxo principal 4.|
+
+| Especificação | Descrição |
+| --- | --- |
+| **Identificação** | UC-04: Realizar a Ordem de Compra (OC) |
+| **Função** | Realizar a compra de ações na bolsa |
+| **Atores** | Usuário e B3 |
+| **Pré-condição** | Estar logado no sistema e ter dinheiro suficiente na carteira para comprar |
+| **Pós-condição** | Comprar uma ação |
+| **Fluxo principal** | 1. Usuário faz o pedido de realizar uma ordem de compra.<br> 2. Sistema faz pedido para a B3 das informações sobre a ação que se deseja realizar a ordem de compra (Compras recentes, Vendas recentes, Valor da ação).<br> 3. B3 manda essas informações para o sistema.<br> 4. Sistema mostra as informações para o Usuário.<br> 5. Usuário completa as informações necessárias (Quantidade de ações a serem compradas, Data para realizar a transação, Assinatura digital).<br> 6. Sistema confere a assinatura colocada pelo usuário.<br> 7. Sistema manda para a B3 as informações da OC.<br> 8. B3 coloca a OC na fila de compras.<br> 9. Sistema mostra que a compra foi enviada para a B3.|
+| **Fluxo alternativo** | |
+| **Fluxo de exceção** | 3e1.1. B3 não manda as informações por causa de problemas.<br> 3e1.2. Sistema mostra que tem um erro no sistema da B3 e para tentar novamente mais tarde.<br><br>6e1.1. Sistema verifica que a assinatura virtual não confere.<br>6e1.2. Sistema notifica o usuário que a assinatura está incorreta.<br>6e1.3. Sistema volta para o fluxo principal 2.|
