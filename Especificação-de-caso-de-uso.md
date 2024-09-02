@@ -97,4 +97,15 @@ fluxo principal | 1. Usuário clica para ver o extrato.<br> 2. Sistema mostra o 
 fluxo alternativo | 2a1.1. Usuário clica em cima de uma das transações.<br> 2a1.1. Sistema vai ou para Uc (visualizar compra) ou UC (visualizar venda)
 Fluxo de exceção |  
 
+Especificação | Descrição
+-- | --
+Identificação | UC-10: Exibir as altas e baixas da bolsa
+Função | Exibir as altas e baixas da bolsa
+Atores | Usuário e B3
+pré-condição | Estar logado
+pós-condição |  
+fluxo principal | 1. Usuário clica na área de visualização de altas e baixas da bolsa.<br> 2. Sistema leva o usuário para a página.<br> 3. Sistema faz o pedido para a B3 das informações das altas e baixas.<br> 4. B3 disponibiliza as altas e baixas da bolsa.<br> 5. Sistema mostra para o usuário as altas e baixas.
+fluxo alternativo |  
+Fluxo de exceção |  
+
 
