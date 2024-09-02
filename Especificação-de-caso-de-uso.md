@@ -75,3 +75,16 @@ fluxo principal | 1. Usuário clica na OV.<br> 2. Sistema mostra opções de alt
 fluxo alternativo | 2a1.1. Usuário clica em fechar a janela de consulta.<br> 2a1.2. Sistema vai para o item 5 do fluxo principal.<br><br>3a1.1. Usuário clica em cancelar a ordem de venda.<br> 3a1.2. Sistema manda para a B3 o protocolo de cancelamento da OV.<br> 3a1.3. B3 cancela a OV e manda mensagem para o sistema do sucesso de   cancelamento.<br>3a1.4. Sistema mostra mensagem de OV cancelada.
 Fluxo de exceção | 3a1.3e1.1. B3 tem algum problema para cancelar a OV.<br> 3a1.3e1.2. Sistema mostra que esse protocolo deve ser feito mais tarde por   causa de problemas com a comunicação com a B3.
 
+Especificação | Descrição
+-- | --
+Identificação | UC-08: Visualizar e alterar a carteira de ações
+Função | Vizualizar a carteira de ações
+Atores | Usuário
+pré-condição | Estar logado
+pós-condição |  
+fluxo principal | 1. Usuário clica na opção de visualizar carteira.<br> 2.  Sistema disponibilza as informações da carteira junto a opção "Negócio Rápido".<br> 3. Usuário clica na opção de "Negócio Rápido".<br> 4. Sistema mostra a opção de compra e venda de ações.
+fluxo alternativo | 2a1.1. Usuário clica para   modificar a carteira.<br> 2a1.2. Sistema abre a opções de fazer pastas na carteira para agrupar do   modo que desejar.<br>2a1.3. Usuário modifica como desejar e clica em salvar.<br> 2a1.4. Sistema salva as informações.<br><br> 4a1.1. Usuário clica na opção de compra.<br> 4a1.2. Sistema leva ele para o caso de uso UC-04.<br><br> 4a2.1. Usuário clica na opção de venda.<br> 4a2.2. Sistema leva o usuário para o caso de uso UC-06.
+Fluxo de exceção | 3e1.1. Usuário clica para fechar a carteira.<br> 3e1.2. Sistema fecha a carteira.
+
+
+
