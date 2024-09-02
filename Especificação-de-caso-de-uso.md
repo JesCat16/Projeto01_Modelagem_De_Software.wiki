@@ -88,7 +88,7 @@ Fluxo de exceção | 3e1.1. Usuário clica para fechar a carteira.<br> 3e1.2. Si
 
 Especificação | Descrição
 -- | --
-Identificação | UC-16: Visualizar o extrato
+Identificação | UC-09: Visualizar o extrato
 Função | Visualizar o extrato
 Atores | Usuário
 pré-condição | Estar logado
