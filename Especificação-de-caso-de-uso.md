@@ -86,5 +86,15 @@ fluxo principal | 1. Usuário clica na opção de visualizar carteira.<br> 2.  
 fluxo alternativo | 2a1.1. Usuário clica para   modificar a carteira.<br> 2a1.2. Sistema abre a opções de fazer pastas na carteira para agrupar do   modo que desejar.<br>2a1.3. Usuário modifica como desejar e clica em salvar.<br> 2a1.4. Sistema salva as informações.<br><br> 4a1.1. Usuário clica na opção de compra.<br> 4a1.2. Sistema leva ele para o caso de uso UC-04.<br><br> 4a2.1. Usuário clica na opção de venda.<br> 4a2.2. Sistema leva o usuário para o caso de uso UC-06.
 Fluxo de exceção | 3e1.1. Usuário clica para fechar a carteira.<br> 3e1.2. Sistema fecha a carteira.
 
+Especificação | Descrição
+-- | --
+Identificação | UC-16: Visualizar o extrato
+Função | Visualizar o extrato
+Atores | Usuário
+pré-condição | Estar logado
+pós-condição |  
+fluxo principal | 1. Usuário clica para ver o extrato.<br> 2. Sistema mostra o extrato de transações.
+fluxo alternativo | 2a1.1. Usuário clica em cima de uma das transações.<br> 2a1.1. Sistema vai ou para Uc (visualizar compra) ou UC (visualizar venda)
+Fluxo de exceção |  
 
 
