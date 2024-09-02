@@ -66,7 +66,7 @@ Fluxo de exceção | 3e1.1. B3 não manda as informações por causa de problema
 
 Especificação | Descrição
 -- | --
-Identificação | UC-10: Alterar e consultar Ordem de Venda (OV)
+Identificação | UC-07: Alterar e consultar Ordem de Venda (OV)
 Função | Realizar o cancelamento da OV
 Atores | Usuário e B3
 pré-condição | Estar logado no sistema e ter uma OV em andamento
