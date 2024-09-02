@@ -62,4 +62,16 @@ pré-condição | Estar logado no sistema e ter uma OC realizado
 pós-condição | Receber o dinheiro da OV
 fluxo principal | 1. Usuário faz o pedido de realizar uma ordem de venda.<br> 2. Sistema faz pedido para a B3 das informações sobre a ação que se deseja   realizar a ordem de venda (Compras recentes, Vendas recentes, Valor da   ação).<br> 3. B3 manda essas informações para o sistema.<br> 4. Sistema mostra as informações para o Usuário.<br> 5. Usuário completa as informações necessárias (Quantidade de ações a serem   vendidas, Data para realizar a transação, Assinatura digital).<br> 6. Sistema confere a assinatura colocada pelo usuário.<br> 7. Sistema manda para a B3 as informações da OV.<br> 8. B3 coloca a OV na fila de compras.<br> 9. Sistema mostra que a compra foi enviada para a B3.
 fluxo alternativo |  
-Fluxo de exceção | 3e1.1. B3 não manda as informações por causa de problemas.<br> 3e1.2. Sistema mostra que tem um erro no sistema da B3 e para tentar   novamente mais tarde.<br> 6e1.1. Sistema verifica que a assinatura virtual não confere.<br> 6e1.2. Sistema notifica o usuário que a assinatura está incorreta.<br> 6e1.3. Sistema volta para o fluxo principal 2.
+Fluxo de exceção | 3e1.1. B3 não manda as informações por causa de problemas.<br> 3e1.2. Sistema mostra que tem um erro no sistema da B3 e para tentar   novamente mais tarde.<br><br> 6e1.1. Sistema verifica que a assinatura virtual não confere.<br> 6e1.2. Sistema notifica o usuário que a assinatura está incorreta.<br> 6e1.3. Sistema volta para o fluxo principal 2.
+
+Especificação | Descrição
+-- | --
+Identificação | UC-10: Alterar e consultar Ordem de Venda (OV)
+Função | Realizar o cancelamento da OV
+Atores | Usuário e B3
+pré-condição | Estar logado no sistema e ter uma OV em andamento
+pós-condição | Alterar o estado ou a OV em si
+fluxo principal | 1. Usuário clica na OV.<br> 2. Sistema mostra opções de alteração e as informações sobre a OV.<br> 3. Usuário clica em alterar a OV.<br> 4. Sistema mostra a opção de cancelamento e alteração das informações da venda (Quantidade, preço de venda, data de realização).<br> 5. Usuário modifica o que deseja e fecha a janela.
+fluxo alternativo | 2a1.1. Usuário clica em fechar a janela de consulta.<br> 2a1.2. Sistema vai para o item 5 do fluxo principal.<br><br>3a1.1. Usuário clica em cancelar a ordem de venda.<br> 3a1.2. Sistema manda para a B3 o protocolo de cancelamento da OV.<br> 3a1.3. B3 cancela a OV e manda mensagem para o sistema do sucesso de   cancelamento.<br>3a1.4. Sistema mostra mensagem de OV cancelada.
+Fluxo de exceção | 3a1.3e1.1. B3 tem algum problema para cancelar a OV.<br> 3a1.3e1.2. Sistema mostra que esse protocolo deve ser feito mais tarde por   causa de problemas com a comunicação com a B3.
+
