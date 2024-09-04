@@ -108,4 +108,52 @@ fluxo principal | 1. Usuário clica na área de visualização de altas e baixas
 fluxo alternativo |  
 Fluxo de exceção |  
 
+Especificação | Descrição
+-- | --
+Identificação | UC-11: Desenvolver sugestões
+Função | Desenvolver sugestões de ações
+Atores | Usuário
+pré-condição | Estar logado
+pós-condição |  
+fluxo principal | 1. Usuário clica na área da   carteira. <br> 2. Sistema leva usuário a página. <br> 3. Sistema mostra na página susgestões de ações para compra.
+fluxo   alternativo
+Fluxo de exceção | 3e1.1. Sistema não consegue criar susgestões. <br> 3e1.2. Sistema mostra mensagem "Não foi possível criar sugestões, tente novamente mais tarde"
+
+Especificação | Descrição
+-- | --
+Identificação | UC-12: Alertar por e-mail
+Função | Alertar o usuário por e-mail
+Atores |  
+pré-condição | Ter cadastro
+pós-condição | Receber alerta
+fluxo principal | 1. Sistema recebe um alerta. <br> 2. Sistem cria um cria E-mail sobre alerta para o usuário     <br> 3. Sistema envia o E-mail para o usuário.
+fluxo   alternativo |
+Fluxo de   exceção |
+
+Especificação | Descrição
+-- | --
+Identificação | UC-13: Criar guia do iniciante
+Função | Criar um guia para iniciantes
+Atores | Funcionário e usuário
+pré-condição | Estar logado e ser novo
+pós-condição | Saber usar o serviço
+fluxo principal | 1. Funcionário cria o guia de iniciante para ser usado na primeira vez que é aberto o serviço. <br> 2. Funcionário manda para o sistema. <br> 3. Usuário loga pela primeira vez. <br> 4. Sistema dá a opção de ler o guia de iniciante. <br> 5. Usuário clica para ler o guia.
+fluxo   alternativo |
+Fluxo de exceção | 5e1.1. Usuário clica em opção "Não quero ler o guia". <br> 5e1.2.Sistema fecha a aba do guia.
+
+Especificação | Descrição
+-- | --
+Identificação | UC-14: Apresentar a data e hora do último login
+Função | Apresentar a data e hora do último login
+Atores | Usuário
+pré-condição | Estar logado e já ter logado antes
+pós-condição |  
+fluxo principal | 1. Usuário clica na aréa de vizualização da atividade da conta. <br> 2. Sistema busca última data e hora em que se efetuou o login. <br> 3. Sistema mostra a data e hora recebido na busca.
+fluxo   alternativo |
+Fluxo de exceção | 2e1.1. Sistema não consegue   buscar data e hora. <br> 2e1.2. Sistema apresenta mensagem "Não foi encontrada ultima data e hora de login, tente novamente mais tarde".
+
+
+
+
+
 
