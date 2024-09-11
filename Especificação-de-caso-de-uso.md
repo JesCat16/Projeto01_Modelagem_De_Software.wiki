@@ -38,8 +38,8 @@
 | **Atores** | Usuário e B3 |
 | **Pré-condição** | Estar logado no sistema e ter dinheiro suficiente na carteira para comprar |
 | **Pós-condição** | Comprar uma ação |
-| **Fluxo principal** | 1. Usuário faz o pedido de realizar uma ordem de compra.<br> 2. Sistema faz pedido para a B3 das informações sobre a ação que se deseja realizar a ordem de compra (Compras recentes, Vendas recentes, Valor da ação).<br> 3. B3 manda essas informações para o sistema.<br> 4. Sistema mostra as informações para o Usuário.<br> 5. Usuário completa as informações necessárias (Quantidade de ações a serem compradas, Data para realizar a transação, Assinatura digital).<br> 6. Sistema confere a assinatura colocada pelo usuário.<br> 7. Sistema manda para a B3 as informações da OC.<br> 8. B3 coloca a OC na fila de compras.<br> 9. Sistema mostra que a compra foi enviada para a B3.|
-| **Fluxo alternativo** | |
+| **Fluxo principal** | 1. Usuário faz o pedido de realizar uma ordem de compra.<br> 2. Sistema faz pedido para a B3 das informações sobre a ação que se deseja realizar a ordem de compra (Compras recentes, Vendas recentes, Valor da ação).<br> 3. B3 manda essas informações para o sistema.<br> 4. Sistema mostra as informações para o Usuário.<br> 5. Usuário completa as informações necessárias (Quantidade de ações a serem compradas, Data para realizar a transação, Assinatura digital, Valor).<br> 6. Sistema confere a assinatura colocada pelo usuário.<br> 7. Sistema manda para a B3 as informações da OC.<br> 8. B3 coloca a OC na fila de compras.<br> 9. Sistema mostra que a compra foi enviada para a B3.<BR> 10. B3 notifica o sistema que a ação foi comprada. <br> 11. Sistema notifica o usuário da compra da ação.|
+| **Fluxo alternativo** | 7a1.1. Sistema segura a ação até o valor desejado for atingido (caso já não seja o atual)<br> 7a1.2. Sistema volta para o fluxo principal 7.|
 | **Fluxo de exceção** | 3e1.1. B3 não manda as informações por causa de problemas.<br> 3e1.2. Sistema mostra que tem um erro no sistema da B3 e para tentar novamente mais tarde.<br><br>6e1.1. Sistema verifica que a assinatura virtual não confere.<br>6e1.2. Sistema notifica o usuário que a assinatura está incorreta.<br>6e1.3. Sistema volta para o fluxo principal 2.|
 
 Especificação | Descrição
@@ -60,8 +60,8 @@ Função | Realizar a venda das ações desejadas
 Atores | Usuário e B3
 pré-condição | Estar logado no sistema e ter uma OC realizado
 pós-condição | Receber o dinheiro da OV
-fluxo principal | 1. Usuário faz o pedido de realizar uma ordem de venda.<br> 2. Sistema faz pedido para a B3 das informações sobre a ação que se deseja   realizar a ordem de venda (Compras recentes, Vendas recentes, Valor da   ação).<br> 3. B3 manda essas informações para o sistema.<br> 4. Sistema mostra as informações para o Usuário.<br> 5. Usuário completa as informações necessárias (Quantidade de ações a serem   vendidas, Data para realizar a transação, Assinatura digital).<br> 6. Sistema confere a assinatura colocada pelo usuário.<br> 7. Sistema manda para a B3 as informações da OV.<br> 8. B3 coloca a OV na fila de compras.<br> 9. Sistema mostra que a compra foi enviada para a B3.
-fluxo alternativo |  
+fluxo principal | 1. Usuário faz o pedido de realizar uma ordem de venda.<br> 2. Sistema faz pedido para a B3 das informações sobre a ação que se deseja   realizar a ordem de venda (Compras recentes, Vendas recentes, Valor da   ação).<br> 3. B3 manda essas informações para o sistema.<br> 4. Sistema mostra as informações para o Usuário.<br> 5. Usuário completa as informações necessárias (Quantidade de ações a serem   vendidas, Data para realizar a transação, Assinatura digital).<br> 6. Sistema confere a assinatura colocada pelo usuário.<br> 7. Sistema manda para a B3 as informações da OV.<br> 8. B3 coloca a OV na fila de compras.<br> 9. Sistema mostra que a compra foi enviada para a B3. 10. B3 notifica o sistema que a ação foi vendida. <br> 11. Sistema notifica o usuário da venda da ação.
+fluxo alternativo |  7a1.1. Sistema segura a ação até o valor desejado for atingido (caso já não seja o atual)<br> 7a1.2. Sistema volta para o fluxo principal 7.
 Fluxo de exceção | 3e1.1. B3 não manda as informações por causa de problemas.<br> 3e1.2. Sistema mostra que tem um erro no sistema da B3 e para tentar   novamente mais tarde.<br><br> 6e1.1. Sistema verifica que a assinatura virtual não confere.<br> 6e1.2. Sistema notifica o usuário que a assinatura está incorreta.<br> 6e1.3. Sistema volta para o fluxo principal 2.
 
 Especificação | Descrição
@@ -77,8 +77,8 @@ Fluxo de exceção | 3a1.3e1.1. B3 tem algum problema para cancelar a OV.<br> 3a
 
 Especificação | Descrição
 -- | --
-Identificação | UC-08: Visualizar e alterar a carteira de ações
-Função | Vizualizar a carteira de ações
+Identificação | UC-08: Visualizar e personalizar a carteira de ações
+Função | Vizualizar a carteira de ações, alterar o layout da carteira e realizar "Negócio Rápido"
 Atores | Usuário
 pré-condição | Estar logado
 pós-condição |  
@@ -99,7 +99,7 @@ Fluxo de exceção |  
 
 Especificação | Descrição
 -- | --
-Identificação | UC-10: Exibir as altas e baixas da bolsa
+Identificação | UC-10: Exibir Ativos da Bolsa
 Função | Exibir as altas e baixas da bolsa
 Atores | Usuário e B3
 pré-condição | Estar logado
