@@ -11,3 +11,6 @@ Diagrama de Sequencia
 
 ### Realizar Ordem de Compra
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%204.drawio.svg)
+
+### Alterar e consultar Ordem de Compra
+![](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CSCaso5.drawio.svg)
