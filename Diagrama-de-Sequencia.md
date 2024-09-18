@@ -5,7 +5,7 @@ Diagrama de Sequencia
 ### Login
 ![_CSCaso2 drawio](https://github.com/user-attachments/assets/01153b57-dd48-4530-80b8-a5b70679ef84)
 
-### Alterar
+### Modificar cadastro
 
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%203.drawio.svg)
 
