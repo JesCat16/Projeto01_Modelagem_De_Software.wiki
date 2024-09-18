@@ -7,14 +7,13 @@
 | **Pós-condição** | Guardar as informações no sistema |
 | **Fluxo principal** | 1. Usuário entra na área de realização de cadastro <br> 2. Sistema mostra o formulário de cadastro pedindo: Nome, CPF, RG, email, telefone, senha, endereço e anexo de identidade. <br> 3. Usuário completa as informações. <br> 4. Sistema recebe as informações completadas. <br> 5. Sistema manda para funcionário formulário para verificação de identidade. <br> 6. Funcionário verifica as informações e confirma identidade.<br> 7. Sistema cria o usuário. <br>|
 | **Fluxo alternativo** | |
-| **Fluxo de exceção** | 3e1.1. Sistema notifica que não estão todos os campos preenchidos.<br> 3e1.2. Sistema volta ao fluxo principal 2.<br> <br> 6e1.1. Funcionário não verifica identidade. <br> 6e1.2. Sistema não cria o usuário.<br>
-4e1.1. Sistema verifica que o CPF colocado já tem cadastro.<br> 4e1.2. Sistema notifica que já tem cadastro com esse CPF e vai para o Caso de Uso UC-02.|
+| **Fluxo de exceção** | 3e1.1. Sistema notifica que não estão todos os campos preenchidos.<br> 3e1.2. Sistema volta ao fluxo principal 2.<br> <br> 6e1.1. Funcionário não verifica identidade. <br> 6e1.2. Sistema não cria o usuário.<br> 4e1.1. Sistema verifica que o CPF colocado já tem cadastro.<br> 4e1.2. Sistema notifica que já tem cadastro com esse CPF e vai para o Caso de Uso UC-02.|
 
 | Especificação | Descrição |
 | --- | --- |
 | **Identificação** | UC-02: Realizar login |
 | **Função** | Logar as pessoas na plataforma |
-| **Atores** | Usuário e Funcionário |
+| **Atores** | Usuário |
 | **Pré-condição** | Ter cadastro |
 | **Pós-condição** | Liberar o acesso à plataforma |
 | **Fluxo principal** | 1. Sistema mostra o formulário de Login com os campos: CPF/email e Senha; E botões de: Realizar cadastro, Esqueci minha senha e Logar.<br> 2. Usuário completa o formulário.<br> 3. Sistema verifica as credenciais.<br> 4. Sistema loga o usuário.|
