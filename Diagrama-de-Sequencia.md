@@ -30,5 +30,8 @@ Diagrama de Sequencia
 ### Exibir Ativos da Bolsa
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CScaso10.drawio.svg)
 
+### Desenvolver sugestões
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%2011.drawio.svg)
+
 ### Alertar por e-mail
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%2012.drawio.svg)
