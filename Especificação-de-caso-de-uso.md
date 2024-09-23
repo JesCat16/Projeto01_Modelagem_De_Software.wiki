@@ -123,7 +123,7 @@ Especificação | Descrição
 -- | --
 Identificação | UC-12: Alertar por e-mail
 Função | Alertar o usuário por e-mail
-Atores |  
+Atores |  B3
 pré-condição | Ter cadastro
 pós-condição | Receber alerta
 fluxo principal | 1. Sistema recebe um alerta. <br> 2. Sistem cria um cria E-mail sobre alerta para o usuário     <br> 3. Sistema envia o E-mail para o usuário.
