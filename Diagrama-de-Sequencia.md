@@ -21,5 +21,8 @@ Diagrama de Sequencia
 ### Alterar e consultar Ordem de Venda
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CScaso7.drawio.svg)
 
+### Visualizar e personalizar a carteira de ações
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%208.drawio.svg)
+
 ### Visualizar Extrato
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%209.drawio.svg)
