@@ -35,3 +35,6 @@ Diagrama de Sequencia
 
 ### Alertar por e-mail
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%2012.drawio.svg)
+
+### Criar guia do iniciante
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CScaso13.drawio.svg)
