@@ -17,3 +17,6 @@ Diagrama de Sequencia
 
 ### Realizar Ordem de Venda
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Diagrama%206.drawio.svg)
+
+### Alterar e consultar Ordem de Venda
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CScaso7.drawio.svg)
