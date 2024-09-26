@@ -38,3 +38,6 @@ Diagrama de Sequencia
 
 ### Criar guia do iniciante
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CScaso13.drawio.svg)
+
+###  Apresentar a data e hora do último login
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/CScaso14.drawio.svg)
