@@ -24,3 +24,6 @@
 
 ### Exibir Ativos da Bolsa
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso10.svg)
+
+### Desenvolver sugestões
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso11.svg)
