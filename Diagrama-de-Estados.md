@@ -18,3 +18,6 @@
 
 ### Visualizar e personalizar a carteira de ações
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso8.drawio.svg)
+
+### Visualizar Extrato
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso9.svg)
