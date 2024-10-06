@@ -12,3 +12,6 @@
 
 ### Alterar e modificar Ordem de Compra
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estado_5.drawio.svg)
+
+### Realizar Ordem de Venda
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso6.svg)
