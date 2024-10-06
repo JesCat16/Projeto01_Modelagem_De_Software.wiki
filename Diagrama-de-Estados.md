@@ -1,10 +1,14 @@
+### Realizar Cadastro
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estado_1.drawio.svg)
 
+### Realizar login
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estado_2.drawio.svg)
 
+### Mudar cadastro
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estado_3.drawio.svg)
 
 ### Realizar Ordem de Compra
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso4.svg)
 
+### Alterar e modificar Ordem de Compra
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estado_5.drawio.svg)
