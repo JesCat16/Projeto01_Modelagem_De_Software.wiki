@@ -21,3 +21,6 @@
 
 ### Visualizar Extrato
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso9.svg)
+
+### Exibir Ativos da Bolsa
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso10.svg)
