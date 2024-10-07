@@ -16,9 +16,6 @@
 ### Realizar Ordem de Venda
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso6.svg)
 
-### 
-![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estado_7.drawio.svg)
-
 ### Visualizar e personalizar a carteira de ações
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/DEcaso8.drawio.svg)
 
