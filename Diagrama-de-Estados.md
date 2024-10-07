@@ -29,6 +29,7 @@
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estados/DEcaso11.svg)
 
 ### Alertar por E-mail
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estados/DEcaso12.svg)
 
 ### Criar guia do iniciante
 
