@@ -32,7 +32,7 @@
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estados/DEcaso12.svg)
 
 ### Criar guia do iniciante
-![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estados/Estado_guia.svg)
+![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estados/Estado_guia.drawio.svg)
 
 ### Apresentar data e hora do ultimo login
 ![image](https://github.com/JesCat16/Projeto01_Modelagem_De_Software/blob/main/Estados/DEcaso14.svg)
